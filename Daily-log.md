@@ -2,15 +2,10 @@
 Making of the project plan and starting to look into how UPPMAX works. 
 
 ### 3/4
-Create folders to organize all files in the project.
-Create links to the original data so I can use it during the project.
-Run FastQC on all sequence files, both DNA and RNA.
-Look how the result was from FastQC. 
-Run MultiQC for all of the files. Then look at the result again. This to get a better overview for all files.
+I created folders to organize all files in the project. Then made links to the original data so I can use it during the project. Then FastQC was ran on all sequence files, both DNA and RNA. I manually looked how the result was from FastQC. MultiQC was made for all of the files. Then I look at the result again. This to get a better overview of the result of all files.
 
 ### 10/4
-Run trimmomatric to get rid of adapters in the raw RNA sequence files.
-Do FastQC for the sequences that were trimmed.
+I ran Trimmomatric to get rid of adapters in the raw RNA sequence files. Then did FastQC for the sequences that were trimmed.
 
 ### 15/4
 ...
