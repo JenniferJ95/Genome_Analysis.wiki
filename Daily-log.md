@@ -8,4 +8,4 @@ I created folders to organize all files in the project. Then made links to the o
 I ran Trimmomatric to get rid of adapters in the raw RNA sequence files. Then did FastQC for the sequences that were trimmed.
 
 ### 15/4
-...
+Ran SOAPdenovo on the DNA sequences. 
