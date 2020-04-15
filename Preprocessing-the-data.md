@@ -6,6 +6,8 @@ After this, I manually checked some of the output html files for the different t
 # MultiQC
 MultiQC was run with the bash script 02_reads_quality_multiqc.sh. Here I also had three different commands for the three different types of sequence files. 
 
+I looked through the output 
+
 # Trimmomatic
 
 
