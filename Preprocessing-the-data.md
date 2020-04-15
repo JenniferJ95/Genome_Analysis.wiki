@@ -1,0 +1,10 @@
+# FastQC
+
+
+# MultiQC
+
+
+# Trimmomatic
+
+
+# FastQC
