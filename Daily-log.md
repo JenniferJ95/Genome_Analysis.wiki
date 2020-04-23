@@ -9,3 +9,10 @@ I ran Trimmomatric to get rid of adapters in the raw RNA sequence files. Then di
 
 ### 15/4
 Ran SOAPdenovo on the DNA sequences. 
+
+### 17/4
+Ran nucmer on the output from SOAPdenovo to be able to then run MUMmerplot.
+Ran MUMmerplot.
+
+### 23/4
+Ran MUMmerplot again to get a png file as output. 
