@@ -9,6 +9,7 @@ MultiQC was run with the bash script 02_reads_quality_multiqc.sh. Here I also ha
 I looked through the output from MultiQC manually. All files looked OK. Therefore, I made the assumption that the already trimmed files were good enough as they were, they did not need any more trimming. The raw RNA files however, needed trimming anyway since they were not trimmed on beforehand. 
 
 # Trimmomatic
-To trim the raw RNA files, I used Trommomatic. This was made to remove adapters from the files. 
+To trim the raw RNA files, I used Trimmomatic. This was made to remove e.g. adapters from the reads that are still there from the sequencing. I used the option illuminaclip, which is said to remove adapters and other illumina specific sequences from the reads. 
 
 # FastQC
+After trimming the raw files, I ran FastQC on them to check the quality again. 
