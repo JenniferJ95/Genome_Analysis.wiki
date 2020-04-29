@@ -15,4 +15,12 @@ Ran nucmer on the output from SOAPdenovo to be able to then run MUMmerplot.
 Ran MUMmerplot.
 
 ### 23/4
-Ran MUMmerplot again to get a png file as output. 
+Ran MUMmerplot again to get a png file as output. The plot did not look good. Therefore, I made a script to remove short contigs (sequence_cleaner.py). Used the script to remove all contigs shorter than 1000bp. 
+
+Then after removing the short contigs, I ran nucmer and then mummerplot again. Here the result looked good. No need to do DNA assembly with spades.
+
+### 28/4
+Started the process of doing transcriptome assembly (RNA assembly). Trinity was going to be used for this. I chose to use genome guided transcriptome assembly. Therefore, I had to first run bowtie2 to get indexes. Then I ran Tophat to align the transcriptome to the genome. 
+
+### 29/4
+Ran Trinity for transcriptome assembly with the output I got from Tophat. 
