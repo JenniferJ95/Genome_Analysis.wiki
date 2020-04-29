@@ -1,8 +1,9 @@
 # Trinity
-...
+Trinity was used to do a de novo assembly of the transcriptome. I decided to do a genome guided transcriptome assembly with trinity. To be able to do this, I needed to have the read alignments as a coordinate-sorted bam file. This was made using Tophat. To run tophat, one need to have a genome index and this I made using bowtie2.
 
-# Nucmer
-...
+Bowtie2 was therefore the first step to do for the transcriptome assembly. Then the output from bowtie was used as the genome index when i ran tophat. In tophat I also had all the RNA-seq reads as input except one file. The input consisted of all trimmed RNA file we got at the beginning and the ones I trimmed myself. The one that was not included was the file that was empty after trimming (2U) since this caused problems for tophat. 
 
-# MUMmerplot
-...
+The output from tophat was then an alignment of the RNA-seq reads to the genome. This output was used in trinity to be able to do the genome-gudided de novo transcriptome assembly. The output from trinity was my finished assembly for the transcriptome.
+
+# Nucmer and MUMmerplot
+To evaluate how good the assembly was, I used nucmer and mummerplot in the same way as I did for the genome assembly. However, here I did not remove all the small alignments/reads. This because genes can be very short and if I had removed the small ones here I could have gotten rid of important short genes that can be interesting. The result was good. I had a kind of straight line which was as steep as wanted. But at the end of it, some parts was missing. I used the --filter option for mummerplot, which could be the reason for this, the parts can have been filtered out. There was also some dots not on the line, so it was a little bit of noise in the plot but not much. My conclusion from the plot was that the assembly I got was good enough. 
