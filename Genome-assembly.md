@@ -1,17 +1,8 @@
-### SOAPdenovo
+# SOAPdenovo
 ...
 
-### Nucmer
+# Nucmer
 ...
 
-### MUMmerplot
-...
-
-### Trinity
-...
-
-### Nucmer for RNA
-...
-
-### MUMmerplot for RNA
+# MUMmerplot
 ...
