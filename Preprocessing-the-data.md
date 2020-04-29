@@ -12,4 +12,4 @@ I looked through the output from MultiQC manually. All files looked OK. Therefor
 To trim the raw RNA files, I used Trimmomatic. This was made to remove e.g. adapters from the reads that are still there from the sequencing. I used the option illuminaclip, which is said to remove adapters and other illumina specific sequences from the reads. 
 
 # FastQC
-After trimming the raw files, I ran FastQC on them to check the quality again. 
+After trimming the raw files, I ran FastQC on them to check the quality again. For one of the four sequences that I trimmed I did not get an html file from the FastQC (this was for the 2U file). This was beacuse the file was empty after trimming it. The trimming step might have removed the whole sequence since this unpaired sequence had so bad quality. When looking at the quality for the other three files, the quality looked good. Therefore I made the assumption that the trimming was ok for the files. 
