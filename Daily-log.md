@@ -25,10 +25,10 @@ Started the process of doing transcriptome assembly (RNA assembly). Trinity was 
 ### 29/4
 Ran Trinity for transcriptome assembly with the output I got from Tophat. 
 
-### 5-15/4
+### 5-15/5
 Been trying to run maker2 to do the structural annotation but it have not worked.
 
-### 16/4
+### 16/5
 Starting the differential expression.
 Ran samtools to look at the content of the bam file from tophat, the file accepted_hits.bam. Then run HTseq on this file together with the original annotation from the paper. 
 
