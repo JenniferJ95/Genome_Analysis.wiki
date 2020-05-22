@@ -1,9 +1,9 @@
-# Homepage
+Homepage
 
-# Introduction
+Introduction
 
-# Methods
+Methods
 
-## Method 1
-## Method 2
-### Method 2.1
+Method 1
+Method 2
+Method 2.1
