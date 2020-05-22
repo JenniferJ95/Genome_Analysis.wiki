@@ -8,4 +8,4 @@
 
   * [Preprocessing the data](https://github.com/JenniferJ95/Genome_Analysis/wiki/Preprocessing-the-data)
   * [Genome assembly](https://github.com/JenniferJ95/Genome_Analysis/wiki/Genome-assembly)
-  * Method 2.1
+  * [Transcriptome assembly](https://github.com/JenniferJ95/Genome_Analysis/wiki/Transcriptome-assembly)
