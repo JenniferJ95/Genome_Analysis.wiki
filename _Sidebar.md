@@ -10,3 +10,7 @@
   * [Transcriptome assembly](https://github.com/JenniferJ95/Genome_Analysis/wiki/Transcriptome-assembly)
   * [Annotation](https://github.com/JenniferJ95/Genome_Analysis/wiki/Annotation)
   * [Differential expression analysis](https://github.com/JenniferJ95/Genome_Analysis/wiki/Differential-expression-analysis)
+
+* [Results](https://github.com/JenniferJ95/Genome_Analysis/wiki/Results)
+
+* 
