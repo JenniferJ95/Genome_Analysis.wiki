@@ -13,4 +13,5 @@
 
 * [Results](https://github.com/JenniferJ95/Genome_Analysis/wiki/Results)
 
-* 
+* [Discussion](https://github.com/JenniferJ95/Genome_Analysis/wiki/Discussion)
+
