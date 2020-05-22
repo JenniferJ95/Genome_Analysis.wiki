@@ -26,10 +26,29 @@ Started the process of doing transcriptome assembly (RNA assembly). Trinity was 
 Ran Trinity for transcriptome assembly with the output I got from Tophat. 
 
 ### 5-15/5
-Been trying to run maker2 to do the structural annotation but it have not worked.
+Been trying to run maker2 to do the structural annotation but it did never work.
 
 ### 16/5
-Starting the differential expression.
 Ran samtools to look at the content of the bam file from tophat, the file accepted_hits.bam. Then run HTseq on this file together with the original annotation from the paper. 
 
-###
+### 18/5
+Ran eggnogmapper for functional annotation. 
+
+Ran TopHat again, this time with each sample one by one, in total TopHat was run 18 times for the 18 different files. Then ran Samtools on the ouputs to get only the pair-ends in a file from each output and also to get single-ends in one file. After this run HTSeq again, this time with only the pair-ends. 
+
+### 19/5
+Had to rerun TopHat and HTSeq again because I thought the last approach was wrong. 
+
+Then started with the differential expression and DESeq in R.
+
+### 20/5
+Continued to work on the analysis with DESeq and finished that part of the project.
+
+### 21/5
+Worked on putting the "wrong" results and codes used during the project into specific folders to sort them out from the codes and results that was the correct ones. Also started to organize all the last parts I wanted on the wiki.
+
+### 22/5 
+Writing on the wiki and analyzing results from the project. 
+
+### 23/5
+...
