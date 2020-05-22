@@ -15,3 +15,4 @@
 
 * [Discussion](https://github.com/JenniferJ95/Genome_Analysis/wiki/Discussion)
 
+* [Daily log](https://github.com/JenniferJ95/Genome_Analysis/wiki/Daily-log)
