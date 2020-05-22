@@ -1,7 +1,6 @@
 * [Homepage](https://github.com/JenniferJ95/Genome_Analysis/wiki)
-
 * [Introduction](https://github.com/JenniferJ95/Genome_Analysis/wiki/Introduction)
-
+* [Project plan](https://github.com/JenniferJ95/Genome_Analysis/wiki/Project-plan)
 * Methods
 
   * Method 1
