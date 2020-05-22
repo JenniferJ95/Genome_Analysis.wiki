@@ -6,6 +6,6 @@
 
 * [Methods](https://github.com/JenniferJ95/Genome_Analysis/wiki/Methods)
 
-  * Method 1
-Method 2
-Method 2.1
+  * [Preprocessing the data](https://github.com/JenniferJ95/Genome_Analysis/wiki/Preprocessing-the-data)
+  * Method 2
+  * Method 2.1
