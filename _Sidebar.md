@@ -5,7 +5,6 @@
 * [Project plan](https://github.com/JenniferJ95/Genome_Analysis/wiki/Project-plan) 
 
 * [Methods](https://github.com/JenniferJ95/Genome_Analysis/wiki/Methods)
-
   * [Preprocessing the data](https://github.com/JenniferJ95/Genome_Analysis/wiki/Preprocessing-the-data)
   * [Genome assembly](https://github.com/JenniferJ95/Genome_Analysis/wiki/Genome-assembly)
   * [Transcriptome assembly](https://github.com/JenniferJ95/Genome_Analysis/wiki/Transcriptome-assembly)
