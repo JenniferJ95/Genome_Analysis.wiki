@@ -3,3 +3,4 @@ In this part I will present all the methods I used during the project for the di
 Subpages for methods:
 * [Preprocessing the data](https://github.com/JenniferJ95/Genome_Analysis/wiki/Preprocessing-the-data)
 * [Genome assembly](https://github.com/JenniferJ95/Genome_Analysis/wiki/Genome-assembly)
+* [Transcriptome assembly](https://github.com/JenniferJ95/Genome_Analysis/wiki/Transcriptome-assembly)
