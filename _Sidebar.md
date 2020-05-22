@@ -7,5 +7,5 @@
 * [Methods](https://github.com/JenniferJ95/Genome_Analysis/wiki/Methods)
 
   * [Preprocessing the data](https://github.com/JenniferJ95/Genome_Analysis/wiki/Preprocessing-the-data)
-  * Method 2
+  * [Genome assembly](https://github.com/JenniferJ95/Genome_Analysis/wiki/Genome-assembly)
   * Method 2.1
