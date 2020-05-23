@@ -1,7 +1,7 @@
 ## SOAPdenovo
 SOAPdenovo is one of several tools that can be used to perform a de novo genome assembly. This one is suitable when you want to assembly short reads, like reads from Illumina as in this case. It can be used for large genome and has been proven good for genomes in human-size, which makes it suitable for this analysis since it handles a genome from a mammal. 
 
-During the analysis, SOAPdenovo was run using the batch script [04_soapdenovo.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/04_soapdenovo.sh). In the command used, the flag -K was set to 49, which means that the kmer was specified to 49. This parameter was used because they used a kmer of 49 in the article. The result from the assembly was then checked using MUMmerplot. 
+During the analysis, SOAPdenovo was run using the batch script [04_soapdenovo.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/04_soapdenovo.sh). In the command used, the flag -K was set to 49, which means that the kmer was specified to 49. This parameter was used because they used a kmer of 49 in the article. The result from the assembly was then validated using MUMmerplot. 
 
 ## NUCmer
 NUCmer is a tool for alignment that uses mummer to find all possible unique matches from e.g. the contig file from a genome assembly. 
