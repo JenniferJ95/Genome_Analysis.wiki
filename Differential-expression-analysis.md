@@ -14,3 +14,5 @@ HTSeq was then run for each one of the files containing the paired-ended reads a
 DESeq2 in R is one way to examine the results from HTSeq and find the genes that have different expression levels between different groups or samples. This is done by setting different conditions to do the comparisons between. 
 
 In this part, the different expression levels were visualized in RStudio locally, not on Uppmax. The code for the analysis is found in the R script [deseq.R](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/deseq.R). During this step I chose to do differential expression analysis between the forelimb and the hindlimb to see what genes differed between the tissues for the bats. Unfortunately I had not time to do analyses for the differen development stages as I in the beginning of the project wanted to do.
+
+The analysis resulted in 20 interesting gene id's that showed different expression levels between the forelimb and the hindlimb. This result is presented in more detail in the [Results](https://github.com/JenniferJ95/Genome_Analysis/wiki/Results) section. 
