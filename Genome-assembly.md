@@ -19,7 +19,7 @@ MUMmerplot cannot handle the output from SOAPdenovo exactly as they were since i
 The output from NUCmer was then used as input for MUMmerplot. 
 
 ## MUMmerplot
-MUMmerplot takes the input from e.g. NUCmer and from this creates a format suitable to plot. The result is a dotplot with one sequence laid out on the x-axis and one on the y-axis, then a dot is plotted at the positions where the two sequences have similarities. 
+MUMmerplot takes the input from e.g. NUCmer and from this creates a format suitable to plot. The result is a dotplot with one sequence laid out on the x-axis and one on the y-axis, then a dot is plotted at the positions where the two sequences have similarities. The purpose of doing this is to visualize how good the results from the assembly was. 
 
 To perform this step the batch script [05_mummerplot.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/05_mummerplot.sh) was used. The result is seen in figure 1. As wanted, there was a straight line for the alignment, there were no breaks or similar in the line. But it was very low, the slope was not as steep as is preferred. Therefore, the next step was to remove too short contigs from the contig file from SOAPdenovo because that could be causing the result to be like this. 
 
