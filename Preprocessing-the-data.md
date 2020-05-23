@@ -24,5 +24,5 @@ In this project Trimmomatic was used to trim the four raw RNA reads. This was ma
 
 The important thing to do was to remove adapters and other sequencing artifacts from the reads, which was done using the option illuminaclip. A minimum quality of 17 was chosen for both ends for the reads because that was what was used in the article. 
 
-## FastQC
+## FastQC after Trimmomatic
 After trimming the raw reads, the quality had to be checked again for those reads. To do this FastQC was run with the batch script [03_reads_quality_fastqc.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/03_reads_quality_fastqc.sh). For one of the four trimmed reads the HTML file was missing from the output from FastQC. The one missing was from the 2U file. The trimmed read was manually checked and it showed that it was empty after the trimming. This could have happened because the read had really low quality, which resulted in the trimming step removing the whole sequence, which can happen for unpaired reads sometimes. When looking at the quality for the other three files, the quality looked good. Therefore the assumption was made that the trimming step was ok for the files and there was no need to do further trimming on them. 
