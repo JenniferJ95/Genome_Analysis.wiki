@@ -10,7 +10,7 @@ This is a method used to sum up all results, from e.g. FastQC and other bioinfor
 
 MultiQC was run with the batch script [02_reads_quality_multiqc.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/02_reads_quality_multiqc.sh). Three commands for MultiQC was used to sum up the results from FastQC into three files. One for the trimmed DNA reads, one for the trimmed RNA reads, and one for the raw RNA reads. 
 
-The output from MultiQC was checked manually, the mean quality scores for the different data sets can be seen in figure 1, 2 and 3. All the reads had good quality. Therefore, the assumption was made that the already trimmed reads were good enough as they were and didn't need any more trimming. The raw RNA reads however, needed trimming anyway since they had not been trimmed at all.
+The output from MultiQC was checked manually, the mean quality scores for the different data sets can be seen in figure 1, 2 and 3. All the reads had good quality. Therefore, the assumption was made that the already trimmed reads were good enough as they were and didn't need any more trimming. The raw RNA reads however, needed trimming anyway since they had not been trimmed at all beforehand.
 
 ![Result from multiqc trimmed DNA reads](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/multiqc_trimmed_dna.png)
 Figure 1: Result from MultiQC for the trimmed DNA reads. 
