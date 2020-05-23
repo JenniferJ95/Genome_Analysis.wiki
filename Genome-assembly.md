@@ -3,8 +3,20 @@ SOAPdenovo is one of several tools that can be used to perform a de novo genome 
 
 During the analysis, SOAPdenovo was run using the batch script [04_soapdenovo.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/04_soapdenovo.sh). In the command used, the flag -K was set to 49, which means that the kmer was specified to 49. This parameter was used because they used a kmer of 49 in the article. The result from the assembly was then checked using MUMmerplot. 
 
-## Nucmer
-To create a file that MUMmerplot can have as input, I chose to use nucmer on the result with contigs I got from soapdenovo. Nucmer use mummer and find all possible unique matches. Then this can be used in mummerplot.
+## NUCmer
+NUCmer is a tool for alignment that uses mummer to find all possible unique matches from e.g. the contig file from a genome assembly. 
+
+MUMmerplot cannot handle the output from SOAPdenovo exactly as they were since it does not accept the format of those files. To create a file that MUMmerplot could have as input NUCmer was used. To do this the following lines of code was run:
+
+`salloc -A g2020008 -p core -n 2 -t 02:00:00 --reservation=g2020008_17`
+
+`module load bioinfo-tools`
+
+`module load MUMmer`
+
+`nucmer /home/jennij/Genome_Analysis/analyses/02_genome_assembly/nucmer/sel2_NW_015504334.fna /home/jennij/Genome_Analysis/analyses/02_genome_assembly/soapdenovo/SOAPdenovo_output_K49.contig`
+
+The output from NUCmer was then used as input for MUMmerplot. 
 
 ## MUMmerplot
 I used mummerplot to get a plot to show how good the assembly was that I got from the assembly made my soapdenovo. The plot I got was a straight line, but the slope was not as steep as it should have been. This can happen when there is a lot of short contigs, and therefore I had to remove them.
