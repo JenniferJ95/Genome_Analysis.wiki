@@ -19,7 +19,12 @@ MUMmerplot cannot handle the output from SOAPdenovo exactly as they were since i
 The output from NUCmer was then used as input for MUMmerplot. 
 
 ## MUMmerplot
+MUMmerplot takes the input from e.g. NUCmer and from this creates a format suitable to plot. The result is a dotplot with one sequence laid out on the x-axis and one on the y-axis, then a dot is plotted at the positions where the two sequence have similarity. 
+
+To perform this step the batch script [05_mummerplot.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/05_mummerplot.sh) was used. 
+
 I used mummerplot to get a plot to show how good the assembly was that I got from the assembly made my soapdenovo. The plot I got was a straight line, but the slope was not as steep as it should have been. This can happen when there is a lot of short contigs, and therefore I had to remove them.
+
 
 ## Remove short contigs
 To remove the short contigs I wrote a script using BioPython to remove all contigs that was shorter than 1000bp. The script was made with inspiration of one I found online. 
