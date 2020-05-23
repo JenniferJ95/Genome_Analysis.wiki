@@ -51,4 +51,7 @@ Worked on putting the "wrong" results and codes used during the project into spe
 Writing on the wiki and analyzing results from the project. 
 
 ### 23/5
-...
+Writing on the wiki and analyzing results from the project. 
+
+### 24/5
+Writing on the wiki and analyzing results from the project. 
