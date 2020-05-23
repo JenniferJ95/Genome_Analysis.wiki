@@ -12,7 +12,7 @@ MultiQC was run with the batch script [02_reads_quality_multiqc.sh](https://gith
 
 The output from MultiQC was checked manually. All the reads had good quality. Therefore, the assumption was made that the already trimmed reads were good enough as they were and didn't need any more trimming. The raw RNA reads however, needed trimming anyway since they had not been trimmed at all.
 
-[[/codes/images_wiki/multiqc_trimmed_dna.png]]   
+[/codes/images_wiki/multiqc_trimmed_dna.png]
 
 ## Trimmomatic
 To trim the raw RNA files, I used Trimmomatic. This was made to remove e.g. adapters from the reads that are still there from the sequencing. I used the option illuminaclip, which is said to remove adapters and other illumina specific sequences from the reads. 
