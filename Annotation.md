@@ -1,5 +1,11 @@
+After doing the assemblies, the next step is to find out what genetic elements there are in the genome for the organism. This is done both by doing a structural annotation and a functional annotation. The structural annotation is made to find the physical regions in a genome, interesting regions to find can be e.g. parts coding for genes, and repetitive sequences. 
+
 ## Structural annotation - Maker2
-To do the structural annotation of the genome assembly, I have used Maker2 and I followed this pipeline: https://reslp.github.io/blog/My-MAKER-Pipeline/. All the commands for this have been run using my bash script "11_maker2.sh" several times. For each step I did, I commented the commands run previously and just added the new one/ones to run below this. This to simply not end up with too many scripts to run this and I thought it was easier to have all the commands together if I for some reason had to go back and start over to do the procedure again. The time reservation for the nodes was also changed in the script between runs when necessary. 
+Maker2 is a tool used to do genome annotation and predict genes in a genome, it can be used for both eukaryotic- and prokaryotic genomes. 
+
+In this project the pipeline presented [here](https://reslp.github.io/blog/My-MAKER-Pipeline/) was followed. All the commands for this were done using the batch scripts [11_maker2.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/11_maker2.sh) and [12_maker2_2.sh](https://github.com/JenniferJ95/Genome_Analysis/blob/master/codes/12_maker2_2.sh). The scrips were run several times, with the different commands commented and uncommented dependent on which step was done at the specific time. This simply to not end up with a huge amount of scripts. The time reservation for the nodes was also changed in the script between runs when necessary. 
+
+Unfortunately, this step was not successful. When following the [pipeline](https://reslp.github.io/blog/My-MAKER-Pipeline/), I always just got to step 4 which was to create another set of hmms with SNAP. Each time I did this, I just ended up with empty files for _genome.ann_ and _genome.dna_. I could not find out what caused this and therefore I could not complete the structural annotation. So because of this I had to move on and use the files for this that we had available from before. 
 
 ## Functional annotation - eggNOGmapper
 ...
