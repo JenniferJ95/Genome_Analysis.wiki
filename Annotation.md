@@ -1,4 +1,4 @@
-After doing the assemblies, the next step is to find out what genetic elements there are in the genome for the organism. This is done both by doing a structural annotation and a functional annotation. The structural annotation is made to find the physical regions in a genome, interesting regions to find can be e.g. parts coding for genes, and repetitive sequences. 
+After doing the assemblies, the next step is to find out what genetic elements there are in the genome for the organism. This is done both by doing a structural annotation and a functional annotation. The structural annotation is made to find the physical regions in a genome, interesting regions to find can be e.g. parts coding for genes, and repetitive sequences. Functional annotation has to do with the biology for the genes, it can be the genes biological function, subcellular location etc.
 
 ## Structural annotation - Maker2
 Maker2 is a tool used to do genome annotation and predict genes in a genome, it can be used for both eukaryotic- and prokaryotic genomes. 
