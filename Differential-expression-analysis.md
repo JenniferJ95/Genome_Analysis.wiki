@@ -1,8 +1,8 @@
-# Tophat
+## Tophat
 ...
 
-# HTseq
+## HTseq
 ...
 
-# DEseq
+## DEseq
 ...
