@@ -10,4 +10,6 @@ Unfortunately, this step was not successful. When following the [pipeline](https
 ## Functional annotation - eggNOG-mapper
 EggNOG-mapper is an [online](http://eggnog-mapper.embl.de) tool used to make a functional annotation of a genome. 
 
-The sequence file used as input for this step was [Trinity-GG.fasta](https://github.com/JenniferJ95/Genome_Analysis/blob/master/analyses/03_rna_assembly/trinity/trinity_out_dir/Trinity-GG.fasta), which was the output from Trinity and the transcriptome assembly. The taxonomic scope was set to Chiroptera, which is the taxonomix order for bats. Moreover, orthology restrictions was set to 'Transfer annotations from one-to-one orthology only. 
+The sequence file used as input for this step was [Trinity-GG.fasta](https://github.com/JenniferJ95/Genome_Analysis/blob/master/analyses/03_rna_assembly/trinity/trinity_out_dir/Trinity-GG.fasta), which was the output from Trinity and the transcriptome assembly. The taxonomic scope was set to Chiroptera, which is the taxonomic order for bats. Moreover, orthology restrictions were set to 'Transfer annotations from one-to-one orthology only.
+
+The results from the eggNOG-mapper were downloaded as an excel file and the output looked good. The annotation seemed to have worked because it found several genes. A presentation of these results can be found in the [Results](https://github.com/JenniferJ95/Genome_Analysis/wiki/Results) section. 
