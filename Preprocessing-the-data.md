@@ -27,8 +27,11 @@ Trimmomatic is used to trim and crop data from Illumina as well as removing adap
 In this project Trimmomatic was used to trim the four raw RNA reads. This was made using the following lines of codes directly in the command line at Uppmax:
 
 `salloc -A g2020008 -p core -n 2 -t 00:59:00`
+
 `module load bioinfo-tools`
+
 `module load trimmomatic`
+
 `java -jar $TRIMMOMATIC_HOME/trimmomatic.jar PE -trimlog rna_seq_trimLogFile /home/jennij/Genome_Analysis/data/rna_data/raw_data/sel2_SRR1719266.1.fastq.gz /home/jennij/Genome_Analysis/data/rna_data/raw_data/sel2_SRR1719266.2.fastq.gz sel2_SRR1719266.trimmed_1P.fastq.gz sel2_SRR1719266.trimmed_1U.fastq.gz sel2_SRR1719266.trimmed_2P.fastq.gz sel2_SRR1719266.trimmed_2U.fastq.gz ILLUMINACLIP:$TRIMMOMATIC_HOME/adapters/TruSeq3-PE.fa:2:30:10 LEADING:17 TRAILING:17`
 
 The important thing to do was to remove adapters and other sequencing artifacts from the reads, which was done using the option illuminaclip. A minimum quality of 17 was chosen for both ends for the reads because that was what was used in the article. 
