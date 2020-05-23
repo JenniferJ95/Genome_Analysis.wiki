@@ -12,6 +12,15 @@ MultiQC was run with the batch script [02_reads_quality_multiqc.sh](https://gith
 
 The output from MultiQC was checked manually. All the reads had good quality. Therefore, the assumption was made that the already trimmed reads were good enough as they were and didn't need any more trimming. The raw RNA reads however, needed trimming anyway since they had not been trimmed at all.
 
+![Result from multiqc trimmed DNA reads](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/multiqc_trimmed_dna.png)
+Figure 1: Result from MultiQC for the trimmed DNA reads. 
+
+![Result from multiqc trimmed RNA reads](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/multiqc_trimmed_rna.png)
+Figure 2: Result from MultiQC for the trimmed RNA reads.
+
+![Result from multiqc raw RNA reads](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/multiqc_raw_rna.png)
+Figure 3: Result from MultiQC for the raw RNA reads.
+
 ## Trimmomatic
 Trimmomatic is used to trim and crop data from Illumina as well as removing adapters from these reads. Depending on the library preparation used during the sequencing, the adapters can cause problems in further analyses of the reads. 
 
