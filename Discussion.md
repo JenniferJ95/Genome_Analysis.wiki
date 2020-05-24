@@ -30,4 +30,7 @@ The genes that had gene names were more closely looked up at e.g. [GenBank](http
 
 **TMEM116**: Showed a higher expression level in the forelimb. It codes for a transmembrane protein, and I was not able to find any more information about the protein than that. TMEM116 was not mentioned in the article. 
 
-**RPL6**: 
+**RPL6**: This is a gene that was mentioned in the paper in figure 5, plot (b). During my project it was found to have higher expression level in the forelimb. RPL6 codes for a protein that is part of the 60S ribosonal subunit and hence, indirectly, has to do with translation. 
+
+**TBX5**: A gene that may be the most interesting one found during my project and it was shown to have a higher expression level in the forelimb. TBX5 is discussed a lot in the paper and has evidence of being required for the development of the forelimb. It is needed for the forelimb bud initiation. A limb bud is an early stage of the development of limbs in vertebrates. TBX5 is therefore, the gene found during my project with the strongest evidence of really being a true result. 
+
