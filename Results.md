@@ -48,7 +48,7 @@ RasGAP-activating-like protein 1
 ## Differential expression analysis - DESeq2 in R
 From the analyses using DESeq2 several interesting genes were found where the expression levels had significant difference between the bats forelimbs and the hindlimbs. The ones examined in more detail was the ones found when picking out the genes that had adjusted p-value of less than 0.05, these 20 genes are presented in table 1. 
 
-Furthermore, plots were made for each of the 20 genes visualizing the counts for them. All 20 plots for the different genes can be found [here](https://github.com/JenniferJ95/Genome_Analysis/tree/master/images_wiki/Plot_counts). On this page, two of them are shown in figure 1 and figure 2 to give an idea of how the plots look without putting all 20 up. 
+Furthermore, plots were made for each of the 20 genes visualizing the counts for them. All 20 plots for the different genes can be found [here](https://github.com/JenniferJ95/Genome_Analysis/tree/master/images_wiki/Plot_counts). On this page, two of them are shown in figure 1 and figure 2 to give an idea of how the plots look.
 
 Table 1: Genes with adjusted p-value less than 0.05 and showed different expression levels for the forelimbs and the hindlimbs.
 
