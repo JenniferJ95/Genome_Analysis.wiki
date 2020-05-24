@@ -51,4 +51,5 @@ From the analyses using DESeq2 several interesting genes were found where the ex
 Furthermore, plots were made for each of the 20 genes visualizing the counts for them. All 20 plots for the different genes can be found [here](https://github.com/JenniferJ95/Genome_Analysis/tree/master/images_wiki/Plot_counts).
 
 Table 1: Genes with adjusted p-value less than 0.05 and showed different expression levels for the forelimbs and the hindlimbs.
+
 ![table genes deseq2](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/deseq2_table.png)
