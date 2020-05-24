@@ -18,4 +18,16 @@ The genes that had gene names were more closely looked up at e.g. [GenBank](http
 
 **FAM216A**: I couldn't find any relevant information about this gene. It was not mentioned in the article but according to my analysis it had a higher expression in the forelimb than the hindlimb.
 
-**VPS29**: 
+**VPS29**: Showed a higher expression level in the forelimb. This gene was not mentioned in the paper. It encodes for a protein involved in the transportation of protein from endosomes to the Golgi network.
+
+**PPP1CC**: This gene had a high expression level in the forelimb. It was not mentioned in the article. But it is said to code for a protein that belongs to the protein phosphatase family and it regulates several cellular processes. One of them being cell division. This is yet another proof of the forelimb having more cell divisions than the hindlimb and hence a faster growth rate. 
+
+**CUX2**: CUX2 was shown in figure 2 and plot (c) in the paper and was one of the genes they had seen had different expression levels in the forelimb and hindlimb. And during my project this showed to have a higher expression level in the hindlimb. This is a [gene](https://www.ncbi.nlm.nih.gov/gene/23316) that has different domains that are DNA-binding motifs. Proteins with DNA-binding domains can have the function that they regulate transcription and hence which genes are expressed and when. Therefore, it is likely that this gene impacts other genes that has to do with the development of the hindlimbs. 
+
+**FAM109A**: A gene with higher expression level in the hindlimb. It codes for a protein that regulates the actin polymerization. This means it has similar function to the gene ARPC3 that had a higher expression level in the forelimb. FAM109A was not mentioned in the article.
+
+**MAPKAPK5**: The only gene that was found both by eggNOG-mapper and the differential expression analysis, however it was not mentioned in the paper. It showed a higher expression level in the forelimb than the hindlimb. It was not mentioned in the paper and the protein it encode is a tumor suppressor.
+
+**TMEM116**: Showed a higher expression level in the forelimb. It codes for a transmembrane protein, and I was not able to find any more information about the protein than that. TMEM116 was not mentioned in the article. 
+
+**RPL6**: 
