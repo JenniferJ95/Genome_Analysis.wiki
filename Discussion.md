@@ -10,3 +10,12 @@ The genes found in the differential expression analysis were presented in the [R
 
 The genes that had gene names were more closely looked up at [GenBank](https://www.ncbi.nlm.nih.gov/genbank/) and a summary of their function will be presented here. 
 
+**P2RX7**: This gene was found to have more expression in the forelimb than the hindlimb. And this is a gene which products are receptors for ATP and has the function as ligand-gated ion channels. This has to do with cellular activity and can lead to changes in gene expression according to [this](https://www.ncbi.nlm.nih.gov/gene/5027) page on GenBank. P2RX7 was not mentioned in the article, but could have a higher expression level in the forelimbs due do more cellular activity in the forelimb than the hindlimbs. 
+
+**ARPC3**: Also a gene that had a higher expression in the forelimb than the hindlimb. This is a gene that has been conserved through evolution and has been found in several other mammals. It says [here](https://www.ncbi.nlm.nih.gov/gene/10094) that it codes for a subunit of a protein complex, which works with the control of actin polymerization in cells. This could mean that the forelimbs are growing more than the hindlimb and therefore this gene has a higher expression level. ARPC3 was not mentioned in the paper.
+
+**GPN3**: Had a higher expression level in forelimb than hindlimb. It encodes for a GTPase and according to [UniProt](https://www.uniprot.org/uniprot/Q9UHW5), it is required for proper localization of RNA polymerase 2. GPN3 was not mentioned in the paper. 
+
+**FAM216A**: I couldn't find any relevant information about this gene. It was not mentioned in the article but according to my analysis it had a higher expression in the forelimb than the hindlimb.
+
+**VPS29**: 
