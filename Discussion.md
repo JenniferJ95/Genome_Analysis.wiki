@@ -6,3 +6,7 @@ As seen in figure 1 on the [Results](https://github.com/JenniferJ95/Genome_Analy
 None of the genes found in eggNOG-mapper was mentioned in the paper either, which is why I decided to not go any further into the analysis of these genes. 
 
 ### Genes from differential expression analysis
+The genes found in the differential expression analysis were presented in the [Results](https://github.com/JenniferJ95/Genome_Analysis/wiki/Results) page. In table 1, the gene id's, gene names, and the log 2 fold change for each gene were presented for the genes having different levels of expression in the forelimb and the hindlimb of the bats. When looking at the log 2 fold change one can see if the gene had more expression in the hindlimb or the forelimb. All genes having a negative log 2 fold change had more expression in the forelimb than the hindlimb, and the ones with a positive log 2 fold change had more expression in the hindlimb than the forelimb. Furthermore, all genes having a gene name starting with _'LOC'_ followed by numbers, are unknown open reading frames for genes. This means that they have not yet been characterized and we don't know what they are coding for. 
+
+The genes that had gene names were more closely looked up at [GenBank](https://www.ncbi.nlm.nih.gov/genbank/) and a summary of their function will be presented here. 
+
