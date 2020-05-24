@@ -16,3 +16,8 @@ Table 1: Genes with adjusted p-value less than 0.05 and showed different express
 
 ![table genes deseq2](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/deseq2_table.png)
 
+![gene id 129485](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/Plot_counts/id129485.png)
+Figure 2: Plot visualizing the counts for the gene with id 129485.
+
+![gene id 130130](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/Plot_counts/id130130.png)
+Figure 2: Plot visualizing the counts for the gene with id 130130.
