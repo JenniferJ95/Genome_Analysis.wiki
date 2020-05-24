@@ -4,7 +4,8 @@ In this section, the major results and the interesting genes found during the pr
 The annotation using eggNOG-mapper found a lot of genes and the files containing the whole results can be found [here](https://github.com/JenniferJ95/Genome_Analysis/tree/master/analyses/04_annotation/functional_annotation/eggnogmapper). There is one xlsx file and one tsv file, both having the result from the same run. Figure 1 shows a sample of the information in the files, the parts shown here is the gene id, gene name, and description of the gene. 
 
 ![eggnog result](https://github.com/JenniferJ95/Genome_Analysis/blob/master/images_wiki/eggnog_result.png)
-Figure 1: Result from eggNOG-mapper, showing gene id, gene name and description for the found genes.
+
+Figure 1: Result from eggNOG-mapper, showing gene id, gene name, and description for the found genes.
 
 ## Differential expression analysis - DESeq2 in R
 From the analyses using DESeq2 several interesting genes were found where the expression levels had significant difference between the bats forelimbs and the hindlimbs. The ones examined in more detail was the ones found when picking out the genes that had adjusted p-value of less than 0.05, these 20 genes are presented in table 1. 
