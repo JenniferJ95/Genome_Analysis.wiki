@@ -55,3 +55,7 @@ Writing on the wiki and analyzing results from the project.
 
 ### 24/5
 Writing on the wiki and analyzing results from the project. 
+
+### 25/5
+Writing on the wiki and analyzing results from the project. 
+Make the powerpoint for the presentation of the project.
