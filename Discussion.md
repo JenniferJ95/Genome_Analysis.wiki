@@ -35,5 +35,13 @@ The genes that had gene names were more closely looked up at e.g. [GenBank](http
 **TBX5**: A gene that may be the most interesting one found during my project and it was shown to have a higher expression level in the forelimb. TBX5 is discussed a lot in the paper and has evidence of being required for the development of the forelimb. It is needed for the forelimb bud initiation. A limb bud is an early stage of the development of limbs for vertebrates. TBX5 is therefore, the gene found during my project with the strongest evidence of really being a true result. 
 
 ### Conclusions
-There were three genes found in the differential expression analysis that was also mentioned in the paper from their analysis. RPL6 and TBX5 was two of them, and these genes had a higher expression level in the forelimb than the hindlimb. The third gene was CUX2 and this one had a higher expression level in the hindlimb. 
+There were three genes found in the differential expression analysis that was also mentioned in the paper from their analysis. RPL6 and TBX5 were two of them, and these genes had a higher expression level in the forelimb than the hindlimb. The third gene was CUX2 and this one had a higher expression level in the hindlimb. 
 
+From the annotation there were not any useful results. The eggNOG-mapper (functional annotation) didn't find any genes that were mentioned in the paper or otherwise seemed to have interesting functions connected to the development of the limbs. The structural annotation with Maker2 was not successful in this case and hence, did not generate any results at all.
+
+### Improvements
+If there was more time, I would have liked to do several of the analyses again and try out different parameters than was used during the project. This to see if this would have any impact on the results. It is really frustrating that the structural annotation did not work, and this is something I would have wanted to look into more. Maybe there was something wrong with the previous steps that I did wrong or the error was because of something else. 
+
+Moreover, it would have been fun to do some of the extra analyses, which I did not have time for. E.g. I think that the ChIP-seq analysis for epigenomics would have been nice to try out. 
+
+Even though there was a lot of error with some parts during the project and the structural annotation that did not work at all for me, I feel that I have learned a lot during this project. Not only about the specific tools but also how to understand how to use new tools I have never worked with before. 
