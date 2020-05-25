@@ -35,3 +35,5 @@ The genes that had gene names were more closely looked up at e.g. [GenBank](http
 **TBX5**: A gene that may be the most interesting one found during my project and it was shown to have a higher expression level in the forelimb. TBX5 is discussed a lot in the paper and has evidence of being required for the development of the forelimb. It is needed for the forelimb bud initiation. A limb bud is an early stage of the development of limbs for vertebrates. TBX5 is therefore, the gene found during my project with the strongest evidence of really being a true result. 
 
 ### Conclusions
+There were three genes found in the differential expression analysis that was also mentioned in the paper from their analysis. RPL6 and TBX5 was two of them, and these genes had a higher expression level in the forelimb than the hindlimb. The third gene was CUX2 and this one had a higher expression level in the hindlimb. 
+
